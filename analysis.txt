@@ -1,0 +1,6 @@
+Student Performance Analysis
+
+This project analyzes student attendance
+and examination marks.
+
+Dataset contains 20000 student records.
